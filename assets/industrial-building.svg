@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative pre-engineered industrial steel building</title>
+  <desc id="desc">A clean architectural illustration of a steel warehouse frame, roof cladding and loading bays.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f4f8"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe5eb"/>
+      <stop offset="1" stop-color="#b9c5d0"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9eef2"/>
+      <stop offset="1" stop-color="#cfd8e0"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8edf1"/>
+      <stop offset="1" stop-color="#c8d1d9"/>
+    </linearGradient>
+    <pattern id="wall-ribs" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M1 0v18" stroke="#a9b5c0" stroke-width="2" opacity=".58"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="1080" fill="url(#sky)"/>
+  <circle cx="1120" cy="170" r="72" fill="#fff" opacity=".8"/>
+  <path d="M0 780h1400v300H0z" fill="url(#ground)"/>
+  <path d="M106 796 710 672l585 145-607 182z" fill="#526273" opacity=".16" filter="url(#shadow)"/>
+  <g stroke="#0a315f" stroke-linejoin="round">
+    <path d="m250 345 465-206 462 208-451 231z" fill="url(#roof)" stroke-width="12"/>
+    <path d="m250 345 12 383 465 240-1-390z" fill="url(#wall)" stroke-width="12"/>
+    <path d="m726 578 451-231 4 388-455 233z" fill="#c6d0d9" stroke-width="12"/>
+    <path d="m250 345 465-206 462 208" fill="none" stroke="#f8fafc" stroke-width="7" opacity=".9"/>
+    <path d="m297 365 415-184 405 183" fill="none" stroke="#8695a3" stroke-width="5"/>
+    <path d="m351 392 359-159 353 158" fill="none" stroke="#aab5bf" stroke-width="4"/>
+    <path d="m407 419 303-135 300 135" fill="none" stroke="#aab5bf" stroke-width="4"/>
+    <path d="m464 447 247-110 245 110" fill="none" stroke="#aab5bf" stroke-width="4"/>
+    <path d="m520 475 191-85 189 85" fill="none" stroke="#aab5bf" stroke-width="4"/>
+    <path d="M262 728h463m-352-344v408m112-359v417m120-470v532" fill="none" stroke="#173f6e" stroke-width="12"/>
+    <path d="M717 235v600m151-526v450m151-379v303m150-232v153" fill="none" stroke="#274d77" stroke-width="10"/>
+    <path d="M725 585 1176 354M725 724l451-231M725 835l451-231" fill="none" stroke="#436487" stroke-width="8" opacity=".8"/>
+    <path d="m273 388 441 228m-442-95 442 226m-440-101 438 224" fill="none" stroke="#54718d" stroke-width="6" opacity=".75"/>
+  </g>
+  <g fill="#092c59">
+    <path d="M280 496h84v214h-84z" opacity=".92"/>
+    <path d="M388 554h84v214h-84z" opacity=".92"/>
+    <path d="M496 610h84v211h-84z" opacity=".92"/>
+    <path d="M605 666h78v208h-78z" opacity=".92"/>
+  </g>
+  <g fill="#d89a17">
+    <path d="m250 345 46-20v17l-46 21z"/>
+    <path d="m715 139 41 18-21 10-40-18z"/>
+    <path d="m1177 347 42 17-44 23-42-17z"/>
+  </g>
+  <path d="M93 905h1212" stroke="#fff" stroke-width="8" opacity=".7"/>
+  <path d="M160 972h1090" stroke="#adb9c4" stroke-width="3" opacity=".8"/>
+</svg>
